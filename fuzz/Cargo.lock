@@ -11,7 +11,7 @@ checksum = "c3d036a3c4ab069c7b410a2ce876bd74808d2d0888a82667669f8e783a898bf1"
 [[package]]
 name = "auth-core"
 version = "0.0.24"
-source = "git+https://github.com/peios/authd.git?rev=327ce68648e1594331c88a457afb261f9000b4c3#327ce68648e1594331c88a457afb261f9000b4c3"
+source = "git+https://github.com/peios/authd.git?rev=af3f0df00b94bf578b27788fc2682d795fe46505#af3f0df00b94bf578b27788fc2682d795fe46505"
 dependencies = [
  "libc",
 ]
