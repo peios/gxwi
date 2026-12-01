@@ -134,7 +134,8 @@ Rejoining a running session does not replace its environment.
 .PP
 The browser waiting page requires a working service worker under the browser's certificate and origin policy.
 It caches its own assets, not an offline desktop.
-Installation completing does not prove that a certificate was retained; verify the installed system independently.
+An installed system makes its own key and certificate when it first starts; installation never copies the live medium's.
+Verify the installed system's certificate on its console before signing in.
 .SH SEE ALSO
 .BR gxwi-server (8),
 .BR gxwi-hello (1),

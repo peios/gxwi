@@ -10,9 +10,10 @@
 //!
 //! Whether the key lasts is the directory's to say, not this module's. On a
 //! live medium `/var/state` is in memory, so each boot makes a new key; on an
-//! installed system it is on disk and the key is kept. The installer carries
-//! a live medium's key into the system it installs, so a browser that set the
-//! machine up goes on trusting it.
+//! installed system it is on disk and the key is kept. The installer never
+//! carries a live medium's key into the system it installs: the installed
+//! system makes its own when it first starts, so that no two machines share
+//! one (PEI-1816).
 
 use std::fs;
 use std::io::{self, Write};
@@ -36,8 +37,7 @@ pub const CERTIFICATE: &str = "certificate.pem";
 /// what a browser shows for it. Readable by everyone.
 pub const FINGERPRINT: &str = "certificate.sha256";
 
-/// SYSTEM alone, and everything made inside inherits it. gxwid and the
-/// installer, which carries the key into an installed system, both run as
+/// SYSTEM alone, and everything made inside inherits it. gxwid runs as
 /// SYSTEM.
 const DIRECTORY_SD: &str = "O:SYG:SYD:P(A;OICI;GA;;;SY)";
 /// What anyone may read: the certificate and its fingerprint.

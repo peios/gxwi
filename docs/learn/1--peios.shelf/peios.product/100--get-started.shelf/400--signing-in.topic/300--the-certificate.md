@@ -54,7 +54,9 @@ the replacement through the trusted channel before importing it.
 
 ## Installation and first boot
 
-Installation, a restored machine image, or loss of persistent certificate
-state can also change the presented certificate. Installation completing
-does not prove that the certificate was retained. Verify the installed
-machine's fingerprint before entering credentials.
+An installed system makes its own key and certificate when it first
+starts, and never has the live medium's, so its certificate always differs
+from the one the installer was served with. A restored machine image, or
+loss of persistent certificate state, can also change the certificate.
+Verify the installed machine's fingerprint on its console before entering
+credentials.
